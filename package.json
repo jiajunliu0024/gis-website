@@ -5,6 +5,11 @@
     "postinstall": "npm install --prefix GIS",
     "dev": "npm run dev --prefix GIS",
     "build": "npm run build --prefix GIS",
-    "preview": "npm run preview --prefix GIS"
+    "preview": "npm run preview --prefix GIS",
+    "preview:worker": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.90.1"
   }
 }
