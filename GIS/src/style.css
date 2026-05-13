@@ -1753,7 +1753,7 @@ button:focus-visible {
   .hero__video-band {
     background:
       linear-gradient(180deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.78)),
-      url("https://images.unsplash.com/photo-1619405399517-d7fce0f13302?auto=format&fit=crop&w=1920&q=82") center / cover no-repeat;
+      url("/images/hero-texture.jpg") center / cover no-repeat;
   }
 }
 
@@ -2033,7 +2033,7 @@ button:focus-visible {
   .evolved-show {
     background:
       linear-gradient(180deg, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.88)),
-      url("https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1920&q=88") center / cover no-repeat;
+      url("/images/evolved-interior.jpg") center / cover no-repeat;
   }
 
   .evolved-show__content {
