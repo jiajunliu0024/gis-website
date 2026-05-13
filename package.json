@@ -1,0 +1,10 @@
+{
+  "name": "gis-website",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix GIS",
+    "dev": "npm run dev --prefix GIS",
+    "build": "npm run build --prefix GIS",
+    "preview": "npm run preview --prefix GIS"
+  }
+}
